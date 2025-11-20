@@ -1,0 +1,69 @@
+:root {
+--bg: #0d1117;
+--text: #e6e7eb;
+--card: #161b22;
+--accent: #3b82f6;
+}
+
+
+body {
+margin: 0;
+font-family: "Segoe UI", Tahoma, sans-serif;
+background: var(--bg);
+color: var(--text);
+}
+
+
+header {
+padding: 60px 20px;
+text-align: center;
+background: var(--card);
+border-bottom: 1px solid #222;
+}
+
+
+h1 {
+font-size: 2.8rem;
+margin-bottom: 10px;
+color: var(--accent);
+}
+
+
+.tagline {
+margin-top: 8px;
+font-size: 1.1rem;
+opacity: 0.8;
+}
+
+
+section {
+padding: 40px 20px;
+max-width: 900px;
+margin: auto;
+}
+
+
+h2 {
+color: var(--accent);
+margin-bottom: 15px;
+}
+
+
+.project-grid {
+display: grid;
+gap: 20px;
+grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+
+.project {
+background: var(--card);
+padding: 20px;
+border-radius: 10px;
+border-left: 4px solid var(--accent);
+}
+
+
+footer {
+text-align: center;
+}
